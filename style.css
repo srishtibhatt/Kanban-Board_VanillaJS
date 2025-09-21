@@ -1,0 +1,43 @@
+body {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+  background: #f4f4f4;
+}
+
+h1 {
+  text-align: center;
+}
+
+form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.board {
+  display: flex;
+  gap: 20px;
+  justify-content: space-around;
+}
+
+.column {
+  background: white;
+  padding: 10px;
+  border-radius: 5px;
+  flex: 1;
+  min-height: 300px;
+  border: 1px solid #ddd;
+}
+
+.task {
+  background: #fafafa;
+  border: 1px solid #ccc;
+  padding: 8px;
+  margin: 5px 0;
+  border-radius: 5px;
+  cursor: grab;
+}
+
+.task.high { border-left: 5px solid red; }
+.task.medium { border-left: 5px solid orange; }
+.task.low { border-left: 5px solid green; }
